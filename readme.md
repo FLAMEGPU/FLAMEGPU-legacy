@@ -23,7 +23,7 @@ The advantages of our contribution are three fold.
 
 ## Documentation
 
-The FLAME GPU documentation and user guide can be found at [https://flamegpu.readthedocs.io/en/master/](https://flamegpu.readthedocs.io/en/master/), with source hosted on GitHub at [FLAMEGPU/docs-legacy](https://github.com/FLAMEGPU/docs-legacy).
+The FLAME GPU (legacy) documentation and user guide can be found at [https://flamegpu.readthedocs.io/en/master/](https://flamegpu.readthedocs.io/en/master/), with source hosted on GitHub at [FLAMEGPU/docs-legacy](https://github.com/FLAMEGPU/docs-legacy).
 
 
 ## Getting FLAME GPU
